@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Graade Calculator</title>
+    <link rel="stylesheet" href="./top_bar.css">
+    <style>
+        body{
+        background-color:#6F7C12; 
+        margin:0px;
+        }
+
+        p {
+        color: rgb(16, 0, 0);
+        text-align: center;
+        font-size: 20px;
+        } 
+
+        h4{
+        text-align: center;
+        }
+
+        
+        h2{
+        text-align: center;
+        }
+        
+       #school_name{
+        display: inline;
+       }
+
+       .input_fields input{
+        width: 1300px;
+        height: 8px;
+        padding: 20px;
+        border: 1px solid rgb(17, 76, 119);
+       }
+    
+        #gwa_form{
+             background-color:#dcdcc4;
+            padding: 5px;
+        }
+
+        #name_fields .input_fields label{
+            height: auto;
+            padding: 13px;
+            padding-right: 20px ;
+            background-color: rgb(119, 104, 81);
+            width: 30px;
+        }
+
+        #grade_fields .input_fields{
+            display: inline-block;
+            width: 30%;
+        }
+
+        #grade_fields .input_fields label{
+            display: inline-block;
+            height: auto;
+            padding: 13px;
+            padding-right: 30px ;
+            background-color: rgb(119, 104, 81);
+            width: 50px;
+
+        }
+        #grade_fields .input_fields input{
+            /* width: 45%; */
+            width: auto;
+            padding: 20px;
+            height: 2px;
+            padding-right: 70px ;
+       }
+
+        form {
+            border-radius: 20px;
+            background-color: #cb7474;
+            padding: 10px;
+            height: 300px;
+            width: 1520px;
+            
+        }
+       
+      
+        .button {
+             border: none;
+             border: none;
+            color: black;
+            padding: 16px 32px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 4px 2px;
+            transition-duration: 0.4s;
+            cursor: pointer;
+        }
+
+
+    </style>
+    <link rel="stylesheet" href="../top_bar.css">
+
+</head>
+<body>
+
+    <div id="top_bar">
+        <h4 id="school_name">Green Wood</h4>  
+        <div id="second_top_bar">
+            <a href="../">Home</a>
+            <a href="">Grade Calculator</a>
+            <a href="../skills_test/">Clubs</a>
+        </div>
+    </div>
+
+    <form id="gwa_form" action="">
+
+        <div id="name_fields">
+            <div class="input_fields">
+                <label for="first_name">First Name</label>
+                <input type="text" id="first_name" name="first_name">
+            </div>
+            <div class="input_fields">
+                <label for="last_name">Last Name</label>
+                <input type="text" id="last_name" name="last_name">
+            </div>
+        </div>
+        
+        
+        <div id="grade_fields">
+
+
+            <div class="input_fields">
+                
+                <label for="science_grade">Science</label>
+                
+                <input type="number" id="science_grade" name="science_grade">
+            </div>
+
+            <div class="input_fields">
+                <label for="english_grade">English</label>
+                <input type="number" id="english_grade" name="english_grade">
+            </div>
+
+            <div class="input_fields">
+                <label for="math_grade">Math</label>
+                <input type="number" id="math_grade" name="math_grade">
+            </div>
+
+            <div class="input_fields">
+                <label for="filipino_grade">Filipino</label>
+                <input type="number" id="filipino_grade" name="filipino_grade">
+            </div>
+
+            <div class="input_fields">
+                <label for="ict_grade">ICT</label>
+                <input type="number" id="ict_grade" name="ict_grade">
+            </div>
+            
+            <div class="input_fields">
+                <label for="pe_grade">PE</label>
+                <input type="number" id="pe_grade" name="pe_grade">    
+            </div>
+        </div>
+        
+    </form>
+    <center>
+        <button py-click="calculateGWA">Calculate Your GWA</button>
+    </center>
+ 
+
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+
+</body>
+</html>
